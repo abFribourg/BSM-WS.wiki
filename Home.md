@@ -10,9 +10,11 @@
 {
  "name" : String,
  "email": String,
- "password". String
+ "password": String
 }
 ```
+
+A noter que le mot de passe est volontairement retiré de la réponse.
 
 | Route | Méthode HTTP | Méthode service | Remarques |
 | --- | --- | --- | --- |

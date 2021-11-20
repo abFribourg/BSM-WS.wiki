@@ -5,5 +5,7 @@
 # Caractéristiques de l'API
 
 ## Routes
-`/users`
-`/documents`
+```
+/users
+/documents
+```

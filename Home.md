@@ -20,7 +20,7 @@ A noter que le mot de passe est volontairement retiré de la réponse.
 | --- | --- | --- | --- |
 | `/users` | POST | create | Crée un utilisateur |
 | `/users/id` | GET | find(id) | Trouve un utilisateur |
-| `/users/id` | PUSH | update(id) | Met à jour un utilisateur |
+| `/users/id` | PATCH | update(id) | Met à jour un utilisateur |
 | `/users/id` | DELETE | delete(id) | Supprime un utilisateur |
 
 ## /documents
@@ -43,6 +43,6 @@ A noter que le mot de passe est volontairement retiré de la réponse.
 | --- | --- | --- | --- |
 | `/documents` | POST | create | Crée un document |
 | `/documents/id` | GET | find(id) | Trouve un document |
-| `/documents/id` | PUSH | update(id) | Mise à jour d'un document |
+| `/documents/id` | PATCH | update(id) | Mise à jour d'un document |
 | `/documents/id` | DELETE | delete(id) | Supprime un document |
 

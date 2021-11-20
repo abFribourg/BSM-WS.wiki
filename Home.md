@@ -8,10 +8,7 @@
 
 | Route | HTTP Method | Service Method | Body structure |
 | --- | --- | --- | --- |
-| `/users` | POST | create | ```name: String
-email: String
-password: String
-´´´ |
+| `/users` | POST | create | ```name: String, email: String, password: String´´´ |
 
 ## /documents
 

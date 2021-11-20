@@ -4,8 +4,10 @@
 
 # Caractéristiques de l'API
 
-## Routes
-```
-/users
-/documents
-```
+## /users
+
+Route | Method | Body structure
+--- | --- | ---
+
+## /documents
+

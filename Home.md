@@ -5,6 +5,7 @@
 # Routes de l'API
 
 ## /users
+Structure de la donnée:
 
 ```
 {
@@ -14,7 +15,7 @@
 }
 ```
 
-A noter que le mot de passe est volontairement retiré de la réponse.
+A noter que le mot de passe `password` est volontairement retiré de la réponse.
 
 | Route | Méthode HTTP | Méthode service | Remarques |
 | --- | --- | --- | --- |

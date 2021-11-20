@@ -6,8 +6,10 @@
 
 ## /users
 
-Route | Method | Body structure
---- | --- | ---
+Route | HTTP Method | Service Method | Body structure
+--- | --- | --- | ---
+´/users´ | POST | create | ´name: String´
+ | | | ´email: String´
 
 ## /documents
 

@@ -11,7 +11,7 @@
 | `/users` | POST | create | ```name: String
 email: String
 password: String
-´´´
+´´´ |
 
 ## /documents
 

@@ -25,6 +25,7 @@ A noter que le mot de passe `password` est volontairement retiré de la réponse
 | `/users/id` | DELETE | delete(id) | Supprime un utilisateur |
 
 ## /documents
+Structure de la donnée:
 
 ```
 {

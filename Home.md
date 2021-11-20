@@ -29,10 +29,10 @@
  "number": String,
  "description": String,
  "versions": [{
-  "identifiant": String,
-  "date": String,
-  "des": String,
-  "ing": String
+    "identifiant": String,
+    "date": String,
+    "des": String,
+    "ing": String
  }]
 }
 ```

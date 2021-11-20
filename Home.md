@@ -7,13 +7,13 @@
 ## /users
 
 | Route | HTTP Method | Service Method | 
-| --- | --- | --- | --- |
+| --- | --- | --- | 
 | `/users` | POST | create | 
 
 ## /documents
 
 | Route | HTTP Method | Service Method | 
-| --- | --- | --- | --- |
+| --- | --- | --- | 
 | `/documents` | POST | create |
 | '/documents/id` | GET | find(id) |
 | '/documents/id` | PUSH | update(id) |

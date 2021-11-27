@@ -24,6 +24,23 @@ A noter que le mot de passe `password` est volontairement retiré de la réponse
 | `/users/id` | PATCH | update(id) | Met à jour un utilisateur |
 | `/users/id` | DELETE | delete(id) | Supprime un utilisateur |
 
+
+## /projects
+Structure de la donnée:
+```
+{
+ "name": String,
+ "number": String,
+ "description": String
+}
+```
+| Route | Méthode HTTP | Méthode service | Remarques |
+| --- | --- | --- | --- |
+| `/projects` | POST | create | Crée un projet |
+| `/projects/id` | GET | find(id) | Trouve un projet |
+| `/projects/id` | PATCH | update(id) | Mise à jour d'un projet |
+| `/projects/id` | DELETE | delete(id) | Supprime un projet |
+
 ## /documents
 Structure de la donnée:
 
@@ -32,6 +49,7 @@ Structure de la donnée:
  "title": String,
  "number": String,
  "description": String,
+ "project": String,
  "versions": [{
     "identifiant": String,
     "date": String,

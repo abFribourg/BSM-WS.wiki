@@ -52,6 +52,7 @@ Structure de la donnée:
  "project": String,
  "versions": [{
     "identifiant": String,
+    "description": String,
     "date": String,
     "des": String,
     "ing": String
